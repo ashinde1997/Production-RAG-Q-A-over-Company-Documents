@@ -1,0 +1,10 @@
+# New Hire Onboarding Checklist
+
+## Day 1 Setup
+Collect your company laptop and security badge from the IT Helpdesk on Floor 3. Complete mandatory SSO and YubiKey enrollment within 24 hours.
+
+## First Week Training
+All new hires must complete Security Awareness Training (Course SEC-101) and Code of Conduct Training (Course HR-102) within their first 7 business days.
+
+## Buddy Program
+Every new hire and intern is paired with an onboarding buddy for their first 60 days. Weekly check-ins are scheduled automatically.

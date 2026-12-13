@@ -1,0 +1,49 @@
+name: RAG Quality & Permission Evals CI
+
+on:
+  pull_request:
+    branches: [ main, master ]
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  rag-evals:
+    name: Unit Tests & RAG Eval Gate
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Verify dataset exists
+        run: |
+          python generate_dataset.py
+
+      - name: Run unit & security tests
+        run: |
+          pytest -v
+
+      - name: Run RAG eval suite (fails on threshold regression or any permission leak)
+        run: |
+          python evals/run_evals.py
+
+      - name: Upload evaluation report artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: rag-eval-report
+          path: |
+            evals/report.json
+            evals/report.md

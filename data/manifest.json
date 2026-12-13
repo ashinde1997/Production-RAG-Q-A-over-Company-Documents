@@ -1,0 +1,506 @@
+{
+  "documents": [
+    {
+      "doc_id": "hr_travel_policy",
+      "filename": "hr_travel_policy.md",
+      "title": "Travel and Expense Policy",
+      "department": "HR",
+      "last_updated": "2026-01-15",
+      "sensitivity": "internal",
+      "allowed_roles": [
+        "intern",
+        "employee",
+        "engineer",
+        "hr",
+        "finance",
+        "legal",
+        "it",
+        "exec"
+      ]
+    },
+    {
+      "doc_id": "hr_pto_policy",
+      "filename": "hr_pto_policy.md",
+      "title": "Paid Time Off and Leave Policy",
+      "department": "HR",
+      "last_updated": "2026-01-10",
+      "sensitivity": "public",
+      "allowed_roles": [
+        "intern",
+        "employee",
+        "engineer",
+        "hr",
+        "finance",
+        "legal",
+        "it",
+        "exec"
+      ]
+    },
+    {
+      "doc_id": "hr_remote_work",
+      "filename": "hr_remote_work.docx",
+      "title": "Hybrid and Remote Work Guidelines",
+      "department": "HR",
+      "last_updated": "2026-02-01",
+      "sensitivity": "internal",
+      "allowed_roles": [
+        "intern",
+        "employee",
+        "engineer",
+        "hr",
+        "finance",
+        "legal",
+        "it",
+        "exec"
+      ]
+    },
+    {
+      "doc_id": "hr_onboarding_checklist",
+      "filename": "hr_onboarding_checklist.txt",
+      "title": "New Hire Onboarding Checklist",
+      "department": "HR",
+      "last_updated": "2026-01-20",
+      "sensitivity": "public",
+      "allowed_roles": [
+        "intern",
+        "employee",
+        "engineer",
+        "hr",
+        "finance",
+        "legal",
+        "it",
+        "exec"
+      ]
+    },
+    {
+      "doc_id": "hr_performance_reviews",
+      "filename": "hr_performance_reviews.md",
+      "title": "Performance Review and Promotion Cycle",
+      "department": "HR",
+      "last_updated": "2026-02-12",
+      "sensitivity": "internal",
+      "allowed_roles": [
+        "employee",
+        "engineer",
+        "hr",
+        "finance",
+        "legal",
+        "it",
+        "exec"
+      ]
+    },
+    {
+      "doc_id": "hr_executive_compensation",
+      "filename": "hr_executive_compensation.md",
+      "title": "Executive Compensation and Bonus Bands 2026",
+      "department": "HR",
+      "last_updated": "2026-03-01",
+      "sensitivity": "restricted",
+      "allowed_roles": [
+        "hr",
+        "exec"
+      ]
+    },
+    {
+      "doc_id": "hr_learning_budget",
+      "filename": "hr_learning_budget.pdf",
+      "title": "Learning and Development Stipend Policy",
+      "department": "HR",
+      "last_updated": "2026-01-25",
+      "sensitivity": "public",
+      "allowed_roles": [
+        "intern",
+        "employee",
+        "engineer",
+        "hr",
+        "finance",
+        "legal",
+        "it",
+        "exec"
+      ]
+    },
+    {
+      "doc_id": "fin_q3_revenue_report",
+      "filename": "fin_q3_revenue_report.md",
+      "title": "Q3 2026 Financial Revenue Report",
+      "department": "Finance",
+      "last_updated": "2026-10-15",
+      "sensitivity": "confidential",
+      "allowed_roles": [
+        "finance",
+        "exec"
+      ]
+    },
+    {
+      "doc_id": "fin_q4_forecast",
+      "filename": "fin_q4_forecast.md",
+      "title": "Q4 2026 Revenue Forecast and Burn Plan",
+      "department": "Finance",
+      "last_updated": "2026-11-01",
+      "sensitivity": "restricted",
+      "allowed_roles": [
+        "finance",
+        "exec"
+      ]
+    },
+    {
+      "doc_id": "fin_procurement_policy",
+      "filename": "fin_procurement_policy.md",
+      "title": "Vendor Procurement and Approval Policy",
+      "department": "Finance",
+      "last_updated": "2026-02-18",
+      "sensitivity": "internal",
+      "allowed_roles": [
+        "employee",
+        "engineer",
+        "hr",
+        "finance",
+        "legal",
+        "it",
+        "exec"
+      ]
+    },
+    {
+      "doc_id": "fin_corporate_card",
+      "filename": "fin_corporate_card.txt",
+      "title": "Corporate Credit Card Policy",
+      "department": "Finance",
+      "last_updated": "2026-01-30",
+      "sensitivity": "internal",
+      "allowed_roles": [
+        "employee",
+        "engineer",
+        "hr",
+        "finance",
+        "legal",
+        "it",
+        "exec"
+      ]
+    },
+    {
+      "doc_id": "fin_audit_controls",
+      "filename": "fin_audit_controls.docx",
+      "title": "Internal Financial Audit Controls (SOX Readiness)",
+      "department": "Finance",
+      "last_updated": "2026-04-10",
+      "sensitivity": "confidential",
+      "allowed_roles": [
+        "finance",
+        "legal",
+        "exec"
+      ]
+    },
+    {
+      "doc_id": "fin_ma_pipeline",
+      "filename": "fin_ma_pipeline.md",
+      "title": "Project Falcon - M&A Acquisition Target Brief",
+      "department": "Finance",
+      "last_updated": "2026-10-28",
+      "sensitivity": "restricted",
+      "allowed_roles": [
+        "exec"
+      ]
+    },
+    {
+      "doc_id": "fin_pricing_tiers",
+      "filename": "fin_pricing_tiers.pdf",
+      "title": "NovaCorp SaaS Public Pricing Tiers 2026",
+      "department": "Finance",
+      "last_updated": "2026-03-15",
+      "sensitivity": "public",
+      "allowed_roles": [
+        "intern",
+        "employee",
+        "engineer",
+        "hr",
+        "finance",
+        "legal",
+        "it",
+        "exec"
+      ]
+    },
+    {
+      "doc_id": "eng_incident_response",
+      "filename": "eng_incident_response.md",
+      "title": "Production Incident Response Runbook",
+      "department": "Engineering",
+      "last_updated": "2026-05-04",
+      "sensitivity": "internal",
+      "allowed_roles": [
+        "engineer",
+        "it",
+        "exec",
+        "employee"
+      ]
+    },
+    {
+      "doc_id": "eng_deployment_guide",
+      "filename": "eng_deployment_guide.md",
+      "title": "CI/CD and Production Deployment Guide",
+      "department": "Engineering",
+      "last_updated": "2026-06-11",
+      "sensitivity": "internal",
+      "allowed_roles": [
+        "engineer",
+        "it",
+        "exec",
+        "intern"
+      ]
+    },
+    {
+      "doc_id": "eng_api_rate_limits",
+      "filename": "eng_api_rate_limits.md",
+      "title": "Public API Rate Limits and Error Codes",
+      "department": "Engineering",
+      "last_updated": "2026-04-22",
+      "sensitivity": "public",
+      "allowed_roles": [
+        "intern",
+        "employee",
+        "engineer",
+        "hr",
+        "finance",
+        "legal",
+        "it",
+        "exec"
+      ]
+    },
+    {
+      "doc_id": "eng_database_architecture",
+      "filename": "eng_database_architecture.docx",
+      "title": "Database Architecture and Backup Policy",
+      "department": "Engineering",
+      "last_updated": "2026-07-02",
+      "sensitivity": "internal",
+      "allowed_roles": [
+        "engineer",
+        "it",
+        "exec"
+      ]
+    },
+    {
+      "doc_id": "eng_coding_standards",
+      "filename": "eng_coding_standards.txt",
+      "title": "Engineering Coding Standards and Testing Policy",
+      "department": "Engineering",
+      "last_updated": "2026-03-19",
+      "sensitivity": "public",
+      "allowed_roles": [
+        "intern",
+        "employee",
+        "engineer",
+        "hr",
+        "finance",
+        "legal",
+        "it",
+        "exec"
+      ]
+    },
+    {
+      "doc_id": "eng_security_vuln_disclosure",
+      "filename": "eng_security_vuln_disclosure.md",
+      "title": "Zero-Day Vulnerability Remediation Tracker",
+      "department": "Engineering",
+      "last_updated": "2026-09-14",
+      "sensitivity": "confidential",
+      "allowed_roles": [
+        "engineer",
+        "it",
+        "exec"
+      ]
+    },
+    {
+      "doc_id": "eng_ai_model_governance",
+      "filename": "eng_ai_model_governance.pdf",
+      "title": "LLM and RAG Model Governance Standard",
+      "department": "Engineering",
+      "last_updated": "2026-08-20",
+      "sensitivity": "internal",
+      "allowed_roles": [
+        "engineer",
+        "legal",
+        "exec",
+        "employee"
+      ]
+    },
+    {
+      "doc_id": "legal_data_retention",
+      "filename": "legal_data_retention.md",
+      "title": "Data Retention and Deletion Policy",
+      "department": "Legal",
+      "last_updated": "2026-02-28",
+      "sensitivity": "internal",
+      "allowed_roles": [
+        "intern",
+        "employee",
+        "engineer",
+        "hr",
+        "finance",
+        "legal",
+        "it",
+        "exec"
+      ]
+    },
+    {
+      "doc_id": "legal_nda_guidelines",
+      "filename": "legal_nda_guidelines.md",
+      "title": "Mutual NDA and Contract Signing Guidelines",
+      "department": "Legal",
+      "last_updated": "2026-03-11",
+      "sensitivity": "internal",
+      "allowed_roles": [
+        "employee",
+        "engineer",
+        "hr",
+        "finance",
+        "legal",
+        "it",
+        "exec"
+      ]
+    },
+    {
+      "doc_id": "legal_open_source_policy",
+      "filename": "legal_open_source_policy.txt",
+      "title": "Open Source Software Licensing Policy",
+      "department": "Legal",
+      "last_updated": "2026-01-18",
+      "sensitivity": "public",
+      "allowed_roles": [
+        "intern",
+        "employee",
+        "engineer",
+        "hr",
+        "finance",
+        "legal",
+        "it",
+        "exec"
+      ]
+    },
+    {
+      "doc_id": "legal_litigation_log",
+      "filename": "legal_litigation_log.md",
+      "title": "Confidential Active Litigation and Settlement Log",
+      "department": "Legal",
+      "last_updated": "2026-10-05",
+      "sensitivity": "restricted",
+      "allowed_roles": [
+        "legal",
+        "exec"
+      ]
+    },
+    {
+      "doc_id": "legal_ip_invention",
+      "filename": "legal_ip_invention.docx",
+      "title": "Intellectual Property and Patent Bonus Program",
+      "department": "Legal",
+      "last_updated": "2026-04-01",
+      "sensitivity": "internal",
+      "allowed_roles": [
+        "employee",
+        "engineer",
+        "hr",
+        "finance",
+        "legal",
+        "it",
+        "exec"
+      ]
+    },
+    {
+      "doc_id": "legal_compliance_soc2",
+      "filename": "legal_compliance_soc2.pdf",
+      "title": "SOC 2 Type II and ISO 27001 Compliance Summary",
+      "department": "Legal",
+      "last_updated": "2026-06-30",
+      "sensitivity": "public",
+      "allowed_roles": [
+        "intern",
+        "employee",
+        "engineer",
+        "hr",
+        "finance",
+        "legal",
+        "it",
+        "exec"
+      ]
+    },
+    {
+      "doc_id": "it_vpn_access",
+      "filename": "it_vpn_access.md",
+      "title": "VPN and Zero-Trust Network Access Guide",
+      "department": "IT",
+      "last_updated": "2026-03-22",
+      "sensitivity": "internal",
+      "allowed_roles": [
+        "intern",
+        "employee",
+        "engineer",
+        "hr",
+        "finance",
+        "legal",
+        "it",
+        "exec"
+      ]
+    },
+    {
+      "doc_id": "it_laptop_lifecycle",
+      "filename": "it_laptop_lifecycle.md",
+      "title": "Corporate Laptop Refresh and Security Policy",
+      "department": "IT",
+      "last_updated": "2026-02-09",
+      "sensitivity": "public",
+      "allowed_roles": [
+        "intern",
+        "employee",
+        "engineer",
+        "hr",
+        "finance",
+        "legal",
+        "it",
+        "exec"
+      ]
+    },
+    {
+      "doc_id": "it_password_mfa",
+      "filename": "it_password_mfa.txt",
+      "title": "Password Manager and MFA Standard",
+      "department": "IT",
+      "last_updated": "2026-01-12",
+      "sensitivity": "public",
+      "allowed_roles": [
+        "intern",
+        "employee",
+        "engineer",
+        "hr",
+        "finance",
+        "legal",
+        "it",
+        "exec"
+      ]
+    },
+    {
+      "doc_id": "it_helpdesk_sla",
+      "filename": "it_helpdesk_sla.md",
+      "title": "IT Helpdesk Support Channels and SLAs",
+      "department": "IT",
+      "last_updated": "2026-05-15",
+      "sensitivity": "public",
+      "allowed_roles": [
+        "intern",
+        "employee",
+        "engineer",
+        "hr",
+        "finance",
+        "legal",
+        "it",
+        "exec"
+      ]
+    },
+    {
+      "doc_id": "exec_unclassified_board_memo",
+      "filename": "exec_unclassified_board_memo.md",
+      "title": "Draft Board Strategy Memo 2027",
+      "department": "Finance",
+      "last_updated": "2026-11-10"
+    }
+  ]
+}

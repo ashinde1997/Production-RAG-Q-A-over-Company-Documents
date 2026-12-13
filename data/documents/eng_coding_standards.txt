@@ -1,0 +1,7 @@
+# Engineering Coding Standards and Testing Policy
+
+## Python Standards
+All Python services target Python 3.12+ with strict type annotations validated by `mypy` and formatted with `ruff`.
+
+## Minimum Test Coverage
+New backend modules must achieve at least 85% line coverage in pytest before merging. Integration tests must never hit production databases.

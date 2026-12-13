@@ -1,0 +1,10 @@
+# Corporate Credit Card Policy
+
+## Eligibility and Limits
+Full-time employees at Manager level and above may request a NovaCorp corporate card. Default monthly credit limits are $5,000 for Managers and $15,000 for Directors.
+
+## Prohibited Charges
+Personal purchases, cash advances, cryptocurrency transactions, and gift cards over $100 are strictly prohibited on corporate cards.
+
+## Monthly Reconciliation
+Cardholders must upload itemized receipts in Expensify by the 5th business day of each month. Repeated late reconciliations result in card suspension.
